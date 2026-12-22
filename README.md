@@ -1,0 +1,2 @@
+# borsa-akvaryumu-guncelleme
+güncelleme
