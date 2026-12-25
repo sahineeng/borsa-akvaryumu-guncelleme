@@ -1,7 +1,7 @@
 {
- "at": "2026-12-25T16:39:36+03:00",
- "tur": "ARA",
- "haberToplam": 7,
- "haberYeni": 1,
- "sorun": "Yalnız VİOP yenilendi (foreks 16:23); diğer göstergelerde kaynaklar eski kopya döndürdü, önceki değerler kaldı. Brent çelişkili: doviz.com 87,99, Ekotürk 24 Aralık son fiyatı 90,80; 87,99 bırakıldı."
+ "at": "2026-12-25T18:48:54+03:00",
+ "tur": "KAPANIŞ",
+ "haberToplam": 8,
+ "haberYeni": 5,
+ "sorun": "Mynet tüm hisseler sayfası eski kopya döndü, kapanış BIST Tüm sayfasından alındı. Euro (13:43) ve ons altın (06:38) son kotasyonları eski saatli. Ethereum yüzdesi öğlenki Mynet bazından hesaplandı."
 }

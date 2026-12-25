@@ -1,20 +1,20 @@
 {
  "gosterge": {
-  "at": "2026-12-25T16:39:36+03:00",
+  "at": "2026-12-25T18:48:54+03:00",
   "xu100": {
-   "v": 11074.14,
-   "chg": -0.18
+   "v": 11073.51,
+   "chg": -0.19
   },
   "xu030": {
-   "v": 14010.39,
-   "chg": -0.43
+   "v": 14020.53,
+   "chg": -0.36
   },
   "viop": {
-   "v": 14081.0,
-   "chg": -0.66
+   "v": 14115.0,
+   "chg": -0.42
   },
   "usd": {
-   "v": 51.6192,
+   "v": 51.6218,
    "chg": 0.0
   },
   "eur": {
@@ -22,31 +22,51 @@
    "chg": -0.07
   },
   "altin": {
-   "v": 6027.3,
-   "chg": -0.16
+   "v": 6035.66,
+   "chg": -0.02
   },
   "ons": {
    "v": 3637.07,
    "chg": 0.0
   },
   "gumus": {
-   "v": 70.7933,
-   "chg": -0.18
+   "v": 70.8915,
+   "chg": -0.04
   },
   "petrol": {
-   "v": 87.99,
-   "chg": -0.52
+   "v": 90.82,
+   "chg": 0.33
   },
   "btc": {
-   "v": 49496.06,
-   "chg": 1.88
+   "v": 49278.28,
+   "chg": 1.43
   },
   "eth": {
-   "v": 1582.76,
-   "chg": 2.44
+   "v": 1568.29,
+   "chg": 1.5
   }
  },
  "haber": [
+  {
+   "baslik": "BIST 100, 25 Aralık'ı %0,19 düşüşle 11.073,51 puandan kapattı; haftalık bazda %0,58 yükseldi.",
+   "kaynak": "Endeks24, 25 Aralık"
+  },
+  {
+   "baslik": "KCAER, en fazla 1 milyar TL tutarında pay geri alım programı açıkladı.",
+   "kaynak": "Bloomberg HT, 25 Aralık"
+  },
+  {
+   "baslik": "Bulls Yatırım, 25 Aralık vadeli 737 milyon TL'lik finansman bonosunu ödeyemediğini KAP'a bildirdi.",
+   "kaynak": "Paratic, 25 Aralık"
+  },
+  {
+   "baslik": "Bakan Şimşek, gelir vergisi, kurumlar vergisi ve KDV oranlarında artış olmayacağını açıkladı.",
+   "kaynak": "Hisse.net, 25 Aralık"
+  },
+  {
+   "baslik": "Yabancı ziyaretçi sayısı kasımda yıllık %3,52 azalarak 2 milyon 706 bin oldu.",
+   "kaynak": "Bloomberg HT, 25 Aralık"
+  },
   {
    "baslik": "ABD'de ticari ham petrol stokları 18 Aralık'ta biten haftada 828 bin varil artarak 423,3 milyon varile çıktı.",
    "kaynak": "Ekotürk, 25 Aralık"
@@ -56,23 +76,7 @@
    "kaynak": "Bloomberg HT, 25 Aralık"
   },
   {
-   "baslik": "BIST 100, 25 Aralık'ta saat 13:00 itibarıyla %0,26 kayıpla 11.066 puana indi; işlem hacmi 23,1 milyar TL oldu.",
-   "kaynak": "Sözcü, 25 Aralık"
-  },
-  {
-   "baslik": "İlk yarıda bankacılık endeksi %0,63 yükseldi; en çok kazandıran bilişim (%1,49), en çok kaybettiren MKYO (%1,36) oldu.",
-   "kaynak": "Sözcü, 25 Aralık"
-  },
-  {
-   "baslik": "Noel tatili nedeniyle pek çok yabancı borsa kapalı; Borsa İstanbul'da işlemler düşük likiditeyle sürüyor.",
-   "kaynak": "Sözcü, 25 Aralık"
-  },
-  {
    "baslik": "2027 asgari ücret kararı Resmi Gazete'de yayımlandı; yeni ücret 1 Ocak 2027'den itibaren geçerli olacak.",
-   "kaynak": "Döviz.com, 25 Aralık"
-  },
-  {
-   "baslik": "BDDK, kullanılmayan kredi kartı limitlerinin azaltılmasını öngören hükümleri yürürlükten kaldırdı.",
    "kaynak": "Döviz.com, 25 Aralık"
   }
  ]
