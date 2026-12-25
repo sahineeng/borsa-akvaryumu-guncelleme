@@ -1,6 +1,6 @@
 {
  "gosterge": {
-  "at": "2026-12-25T16:27:43+03:00",
+  "at": "2026-12-25T16:39:36+03:00",
   "xu100": {
    "v": 11074.14,
    "chg": -0.18
@@ -10,8 +10,8 @@
    "chg": -0.43
   },
   "viop": {
-   "v": 14096.0,
-   "chg": -0.56
+   "v": 14081.0,
+   "chg": -0.66
   },
   "usd": {
    "v": 51.6192,
@@ -47,6 +47,10 @@
   }
  },
  "haber": [
+  {
+   "baslik": "ABD'de ticari ham petrol stokları 18 Aralık'ta biten haftada 828 bin varil artarak 423,3 milyon varile çıktı.",
+   "kaynak": "Ekotürk, 25 Aralık"
+  },
   {
    "baslik": "İkinci el araç satışında uygulanan 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı.",
    "kaynak": "Bloomberg HT, 25 Aralık"
