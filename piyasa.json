@@ -1,0 +1,63 @@
+{
+ "gosterge": {
+  "at": "2026-12-24T18:42:00+03:00",
+  "xu100": {
+   "v": 11094.44,
+   "chg": 1.32
+  },
+  "xu030": {
+   "v": 14071.11,
+   "chg": 1.28
+  },
+  "viop": {
+   "v": 14176,
+   "chg": 0.98
+  },
+  "usd": {
+   "v": 51.6206,
+   "chg": 0.28
+  },
+  "eur": {
+   "v": 55.3217,
+   "chg": 0.34
+  },
+  "altin": {
+   "v": 6047.51,
+   "chg": 1.07
+  },
+  "ons": {
+   "v": 3637.8,
+   "chg": 0.49
+  },
+  "gumus": {
+   "v": 70.81,
+   "chg": 2.12
+  },
+  "petrol": {
+   "v": 87.94,
+   "chg": -0.61
+  },
+  "btc": {
+   "v": 49365.79,
+   "chg": 4.56
+  }
+ },
+ "haber": [
+  {
+   "baslik": "BIST 100, 24 Aralık'ta %1,32 yükselişle 11.094,44 puandan kapandı. Bankacılık endeksi %2,96 değer kazandı.",
+   "kaynak": "Anadolu Ajansı, 24 Aralık"
+  },
+  {
+   "baslik": "ISCTR'nin 23 Aralık'ta başlayan pay geri alım programı, bankacılık endeksindeki yükselişe destek verdi.",
+   "kaynak": "CNBC-e, 24 Aralık"
+  },
+  {
+   "baslik": "ABD ile Çin arasındaki ticaret anlaşmasının 6 ay uzatılması küresel piyasalarda olumlu bir hava yarattı.",
+   "kaynak": "CNBC-e, 24 Aralık"
+  },
+  {
+   "baslik": "Noel nedeniyle yurt dışındaki bazı piyasalar 24 Aralık'ta erken kapanıyor, 25 Aralık'ta tam gün kapalı olacak.",
+   "kaynak": "CNBC-e, 24 Aralık"
+  }
+ ]
+}
