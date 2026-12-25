@@ -1,63 +1,75 @@
 {
  "gosterge": {
-  "at": "2026-12-24T18:42:00+03:00",
+  "at": "2026-12-25T16:27:43+03:00",
   "xu100": {
-   "v": 11094.44,
-   "chg": 1.32
+   "v": 11074.14,
+   "chg": -0.18
   },
   "xu030": {
-   "v": 14071.11,
-   "chg": 1.28
+   "v": 14010.39,
+   "chg": -0.43
   },
   "viop": {
-   "v": 14176,
-   "chg": 0.98
+   "v": 14096.0,
+   "chg": -0.56
   },
   "usd": {
-   "v": 51.6206,
-   "chg": 0.28
+   "v": 51.6192,
+   "chg": 0.0
   },
   "eur": {
-   "v": 55.3217,
-   "chg": 0.34
+   "v": 55.2974,
+   "chg": -0.07
   },
   "altin": {
-   "v": 6047.51,
-   "chg": 1.07
+   "v": 6027.3,
+   "chg": -0.16
   },
   "ons": {
-   "v": 3637.8,
-   "chg": 0.49
+   "v": 3637.07,
+   "chg": 0.0
   },
   "gumus": {
-   "v": 70.81,
-   "chg": 2.12
+   "v": 70.7933,
+   "chg": -0.18
   },
   "petrol": {
-   "v": 87.94,
-   "chg": -0.61
+   "v": 87.99,
+   "chg": -0.52
   },
   "btc": {
-   "v": 49365.79,
-   "chg": 4.56
+   "v": 49496.06,
+   "chg": 1.88
+  },
+  "eth": {
+   "v": 1582.76,
+   "chg": 2.44
   }
  },
  "haber": [
   {
-   "baslik": "BIST 100, 24 Aralık'ta %1,32 yükselişle 11.094,44 puandan kapandı. Bankacılık endeksi %2,96 değer kazandı.",
-   "kaynak": "Anadolu Ajansı, 24 Aralık"
+   "baslik": "İkinci el araç satışında uygulanan 6 ay şartı 4 aya indirildi, kilometre sınırı kaldırıldı.",
+   "kaynak": "Bloomberg HT, 25 Aralık"
   },
   {
-   "baslik": "ISCTR'nin 23 Aralık'ta başlayan pay geri alım programı, bankacılık endeksindeki yükselişe destek verdi.",
-   "kaynak": "CNBC-e, 24 Aralık"
+   "baslik": "BIST 100, 25 Aralık'ta saat 13:00 itibarıyla %0,26 kayıpla 11.066 puana indi; işlem hacmi 23,1 milyar TL oldu.",
+   "kaynak": "Sözcü, 25 Aralık"
   },
   {
-   "baslik": "ABD ile Çin arasındaki ticaret anlaşmasının 6 ay uzatılması küresel piyasalarda olumlu bir hava yarattı.",
-   "kaynak": "CNBC-e, 24 Aralık"
+   "baslik": "İlk yarıda bankacılık endeksi %0,63 yükseldi; en çok kazandıran bilişim (%1,49), en çok kaybettiren MKYO (%1,36) oldu.",
+   "kaynak": "Sözcü, 25 Aralık"
   },
   {
-   "baslik": "Noel nedeniyle yurt dışındaki bazı piyasalar 24 Aralık'ta erken kapanıyor, 25 Aralık'ta tam gün kapalı olacak.",
-   "kaynak": "CNBC-e, 24 Aralık"
+   "baslik": "Noel tatili nedeniyle pek çok yabancı borsa kapalı; Borsa İstanbul'da işlemler düşük likiditeyle sürüyor.",
+   "kaynak": "Sözcü, 25 Aralık"
+  },
+  {
+   "baslik": "2027 asgari ücret kararı Resmi Gazete'de yayımlandı; yeni ücret 1 Ocak 2027'den itibaren geçerli olacak.",
+   "kaynak": "Döviz.com, 25 Aralık"
+  },
+  {
+   "baslik": "BDDK, kullanılmayan kredi kartı limitlerinin azaltılmasını öngören hükümleri yürürlükten kaldırdı.",
+   "kaynak": "Döviz.com, 25 Aralık"
   }
  ]
 }
