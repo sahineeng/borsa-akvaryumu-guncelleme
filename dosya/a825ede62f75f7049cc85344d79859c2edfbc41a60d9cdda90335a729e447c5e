@@ -1,0 +1,25 @@
+// Borsa Akvaryumu müziği: beş özgün parça (muz1–muz5.json, opus). Parçalar yumuşak geçişle art arda çalar.
+(()=>{'use strict';
+const P=['Gün Doğumu','Mercan Bahçesi','Kıyı Boyu','Ay Işığı','Derin Mavi'],HAR=[2,0],SAK=[4,3,1],GEC=7;
+window.aquaMuzik=(ctx,o={})=>{
+ const cik=ctx.createGain();cik.gain.value=0;cik.connect(o.hedef||ctx.destination);
+ let ses=0,hava=0,acik=false,simdi=null,no=0,sonB=null,is=0,hata=0;const DP=new Map();
+ try{const n=+localStorage.getItem('aq_muzik_no');if(n>=0&&n<P.length)no=n|0}catch(e){}
+ // en çok iki parça bellekte kalır
+ const al=i=>{if(!DP.has(i)){DP.set(i,fetch('muz'+(i+1)+'.json').then(r=>{if(!r.ok)throw new Error('muz'+(i+1));return r.json()}).then(j=>{const b=atob(j.d),u=new Uint8Array(b.length);for(let k=0;k<u.length;k++)u[k]=b.charCodeAt(k);return{u,t:j.t}}).catch(e=>{DP.delete(i);throw e}));for(const k of DP.keys()){if(DP.size<=2)break;if(k!==i&&k!==no)DP.delete(k)}}return DP.get(i)};
+ const sec=()=>{const G=hava>.25?HAR:hava<-.25?SAK:null;if(!G)return(no+1)%P.length;const k=G.indexOf(no);return G[(k+1)%G.length]};
+ // önce akıcı oynatıcı, izin yoksa çözülmüş ses
+ async function ac(i){const{u,t}=await al(i),g=ctx.createGain();g.gain.value=0;g.connect(cik);
+  try{const url=URL.createObjectURL(new Blob([u],{type:t})),a=new Audio();a.preload='auto';a.src=url;const s=ctx.createMediaElementSource(a);s.connect(g);await a.play();
+   return{i,g,kalan:()=>isFinite(a.duration)?a.duration-a.currentTime:1e9,dur:()=>a.pause(),devam:()=>a.play(),bitir:()=>{a.pause();a.removeAttribute('src');s.disconnect();g.disconnect();URL.revokeObjectURL(url)}}}
+  catch(e){if(e&&e.name==='NotAllowedError')throw e;const b=await ctx.decodeAudioData(u.buffer.slice(0));let n=null,t0=0,k=0;const cal=()=>{n=ctx.createBufferSource();n.buffer=b;n.connect(g);t0=ctx.currentTime-k;n.start(0,k)};cal();
+   return{i,g,kalan:()=>b.duration-(ctx.currentTime-t0),dur:()=>{k=ctx.currentTime-t0;try{n.stop()}catch(e){}},devam:async()=>cal(),bitir:()=>{try{n.stop()}catch(e){}g.disconnect()}}}}
+ const rampa=(g,v,s)=>{const t=ctx.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(v,t+s)};
+ async function gec(i,sn){const bu=++is;let y;try{y=await ac(i)}catch(e){if(e&&e.name==='NotAllowedError')throw e;if(++hata<4){console.warn('parça',e);setTimeout(()=>{if(acik&&bu===is)gec((i+1)%P.length,sn).catch(()=>{})},4000);if(simdi)return}throw e}
+  if(bu!==is||!acik){y.bitir();return}hata=0;const e=simdi;simdi=y;no=i;try{localStorage.setItem('aq_muzik_no',i)}catch(x){}rampa(y.g,1,1.2);if(e){rampa(e.g,0,sn);setTimeout(()=>e.bitir(),sn*1000+300)}if(R.degis)R.degis()}
+ setInterval(()=>{if(!acik||!simdi)return;const k=simdi.kalan();if(k<45&&sonB!==simdi){sonB=simdi;al(sec()).catch(()=>{})}if(k<GEC+.6&&!simdi.gt){simdi.gt=1;gec(sec(),GEC).catch(()=>{})}},400);
+ const R={degis:null,hazir:()=>!!simdi,_d:()=>simdi,ad:()=>simdi?P[simdi.i]:P[no],hava:v=>{hava=v},ses:v=>{ses=v;if(acik)rampa(cik,v,.15)},
+  basla:async v=>{ses=v;acik=true;if(simdi){await simdi.devam();rampa(cik,v,.8)}else{rampa(cik,v,.8);await gec(no,1.2)}},
+  sonraki:()=>{if(acik)gec((no+1)%P.length,1.5).catch(()=>{})},
+  dur:()=>{acik=false;is++;rampa(cik,0,1.6);const s=simdi;setTimeout(()=>{if(!acik&&s&&s===simdi)s.dur()},1800)}};
+ return R}})();
